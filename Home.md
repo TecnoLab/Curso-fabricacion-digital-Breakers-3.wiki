@@ -1,6 +1,6 @@
 ![]()
 
-# Curso Breakers 3
+# Curso Breakers 3: Chicas
 
 ![]()
 
