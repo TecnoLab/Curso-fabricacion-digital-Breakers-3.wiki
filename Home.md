@@ -2,7 +2,9 @@
 
 # Curso Breakers 3: Chicas
 
-![]()
+![](https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-breakers.jpg)
+
+[[https://github.com/TecnoLab/Curso-fabricacion-digital-Breakers/raw/master/wiki/Logo-La-Rueca.png|width=400px]]
 
 ## Ficha
 * **Fecha comienzo**: Lunes, 13-Feb-2017
