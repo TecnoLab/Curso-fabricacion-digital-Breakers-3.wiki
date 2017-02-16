@@ -17,6 +17,7 @@
 
 ## Albumes de fotos
 * [Sesión 1: Kick-off](https://goo.gl/photos/VCFhWPFvBQvdnwJf7)
+* [Sesión 2: Diseño 2D (I)]()
 
 
 TODO
