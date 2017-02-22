@@ -9,7 +9,7 @@
 ## Ficha
 * **Fecha comienzo**: Lunes, 13-Feb-2017
 * **Fecha de fin**: Lunes, 6-Marzo-2017
-* **Apuntados al curso**: 5
+* **Apuntados al curso**: 6
 * **Formadores**: Daniel Cañaveral y [Juan González](https://github.com/Obijuan) (Obijuan)
 * **Duración**: 40h, dividido en 10 sesiones de 4 horas
 * **Lugar**: [Tecnolab](http://tecnolab.larueca.info/). C/ Betancunia 4, Local. 28017 Madrid
