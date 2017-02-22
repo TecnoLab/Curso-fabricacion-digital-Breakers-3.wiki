@@ -15,6 +15,8 @@
 * **Lugar**: [Tecnolab](http://tecnolab.larueca.info/). C/ Betancunia 4, Local. 28017 Madrid
 * [Programa Breakers](http://www.fundacionorange.es/fablabs/breakers/), de la **Fundación Orange**
 
+* Artículo: [Las ‘breakers’ diseñan su nuevo mundo con entusiasmo e ilusión](http://www.nobbot.com/destacados/breakers-disenan-entusiasmo/), sobre el curso
+
 ## Albumes de fotos
 * [Sesión 1: Kick-off](https://goo.gl/photos/VCFhWPFvBQvdnwJf7)
 * [Sesión 2: Diseño 2D (I)](https://goo.gl/photos/J8LytA4PL2HmBCek8)
