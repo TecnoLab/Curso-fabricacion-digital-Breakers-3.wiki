@@ -14,7 +14,6 @@
 * **Duración**: 40h, dividido en 10 sesiones de 4 horas
 * **Lugar**: [Tecnolab](http://tecnolab.larueca.info/). C/ Betancunia 4, Local. 28017 Madrid
 * [Programa Breakers](http://www.fundacionorange.es/fablabs/breakers/), de la **Fundación Orange**
-
 * Artículo: [Las ‘breakers’ diseñan su nuevo mundo con entusiasmo e ilusión](http://www.nobbot.com/destacados/breakers-disenan-entusiasmo/), sobre el curso
 
 ## Albumes de fotos
