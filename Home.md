@@ -25,7 +25,7 @@
 * [Sesión 6: Diseño 3D (II)](https://goo.gl/photos/Y9PyYfGLHikTfVJL7)
 * [Sesión 7: Proyectos I](https://goo.gl/photos/1SFCXtZ8zjUh1mhQ6)
 * [Sesión 8: Electrónica](https://goo.gl/photos/s3bs5QSHaE2owVxE6)
-* Sesión 9:
+* [Sesión 9: Proyectos II](https://goo.gl/photos/UnZ8dEFGqYqm7G1A9)
 * Sesión 10:
 
 * [Otro Album con más fotos del curso completo](https://goo.gl/photos/by4nEuwcDUpkzKK29)
