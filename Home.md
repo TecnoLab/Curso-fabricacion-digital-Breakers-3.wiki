@@ -23,7 +23,7 @@
 * [Sesión 4: Paso 2D al 3D](https://goo.gl/photos/WixyNKR85hTFxobN7)
 * [Sesión 5: Diseño 3D](https://goo.gl/photos/pbFWtQ1YMAqvTR2N7)
 * [Sesión 6: Diseño 3D (II)](https://goo.gl/photos/Y9PyYfGLHikTfVJL7)
-* Sesión 7:
+* [Sesión 7: Proyectos I](https://goo.gl/photos/1SFCXtZ8zjUh1mhQ6)
 * Sesión 8:
 * Sesión 9:
 * Sesión 10:
