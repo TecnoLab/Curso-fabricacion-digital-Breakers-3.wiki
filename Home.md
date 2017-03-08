@@ -26,8 +26,10 @@
 * Sesión 7:
 * Sesión 8:
 * Sesión 9:
+* Sesión 10:
 
-TODO
+* [Otro Album con más fotos del curso completo](https://goo.gl/photos/by4nEuwcDUpkzKK29)
+
 
 ## Máquinas y Equipos
 
