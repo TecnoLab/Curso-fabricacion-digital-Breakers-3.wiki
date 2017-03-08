@@ -26,10 +26,8 @@
 * [Sesión 7: Proyectos I](https://goo.gl/photos/1SFCXtZ8zjUh1mhQ6)
 * [Sesión 8: Electrónica](https://goo.gl/photos/s3bs5QSHaE2owVxE6)
 * [Sesión 9: Proyectos II](https://goo.gl/photos/UnZ8dEFGqYqm7G1A9)
-* Sesión 10:
-
+* [Sesión 10: Visita a Sonia Verdú, en la Escuela de Arte Francisco Alcántara](https://goo.gl/photos/CghqG8mv7ocLXXpTA)
 * [Otro Album con más fotos del curso completo](https://goo.gl/photos/by4nEuwcDUpkzKK29)
-
 
 ## Máquinas y Equipos
 
